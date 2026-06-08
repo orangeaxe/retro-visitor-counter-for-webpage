@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "visitorCounter": {
+      "count": {
+        ".read": true,
+        ".write": "newData.isNumber() && newData.val() >= 0 && newData.val() <= data.val() + 1"
+      }
+    }
+  }
+}
